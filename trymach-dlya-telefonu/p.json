@@ -1,0 +1,159 @@
+{
+ "items": {
+  "g0-hero": {
+   "ar": "1:1",
+   "x": 4,
+   "refs": [
+    "ref-bed",
+    "ref-open",
+    "ref-clamp"
+   ],
+   "p": "Square 1:1 e-commerce product infographic, premium marketplace style. Background: evening bedroom, warm bedside lamp light, natural linen bedding in sand and white tones, plain solid light-wood headboard with an open top edge, softly blurred, cinematic warm light with a cool blue glow from the screen, high contrast, vivid colors. Product, large, about 50% of the frame, on the right: a matte black metal spring-arm holder for a phone or tablet, exactly as in the reference photos: a C-shaped black desk clamp with a chrome vertical screw, a round pressure pad on top of the screw and a small chrome T-bar handle with two ball ends, plus a black star-shaped side knob; a black vertical socket on the clamp; from it ONE continuous articulated arm of THREE sections: two long equal sections (35 cm each), each made of two thin parallel black square bars with visible black coil springs and small silver rivets at the joints, then one clearly shorter single-bar section (20 cm); at its end a black cylindrical ball head, a short chrome rod and a black spring-loaded cradle with two jaws. Everything is black and chrome, NO red parts, no logos, no text on the product. The clamp is fixed on the top edge of the headboard exactly like in the first reference photo, the arm goes up and forward in an arc and holds a generic modern black smartphone with no logo, gripped by the cradle jaws at its two SHORT ends, the jaws do not cover the screen, horizontal, the screen facing the person and showing a calm mountain lake landscape. The arm is one unbroken chain: furniture edge, clamp, socket, long section, long section, short section, ball head, cradle, device. Only one arm, nothing floats in the air. The clamp grips the edge from both sides, the edge is a board about 3-4 cm thick. A young woman lies on the pillow in the lower part of the frame under a linen blanket, both arms relaxed under the blanket, she looks at the screen with a light smile; the phone is about 40 cm from her face, slightly to the side. Top: huge ultra-bold uppercase Ukrainian headline in two lines \"РУКИ\" and \"ВІЛЬНІ\", glossy white-to-light-blue gradient letters with subtle 3D depth and drop shadow. Below the headline: rounded sky-blue (#45C8FF) pill badge with dark text \"90 СМ\". Left column: 4 feature badges, each a circular sky-blue icon badge with a simple dark line icon, bold uppercase white title and one short line of regular white text: \"ТЕЛЕФОН І ПЛАНШЕТ\" / \"пристрої 12–25 см\"; \"ПОВОРОТ 360°\" / \"вертикально й горизонтально\"; \"НА КРАЙ ДО 5,5 СМ\" / \"без свердління\"; \"МЕТАЛ\" / \"три секції\". Clean modern sans-serif typography, perfect Cyrillic spelling, all text crisp and legible, no other text, no logos, no watermark."
+  },
+  "g0-hero-16x9": {
+   "ar": "16:9",
+   "x": 1,
+   "refs": [
+    "обраний g0-hero",
+    "ref-bed",
+    "ref-open"
+   ],
+   "p": "Wide 16:9 cinematic photo, NO text at all, the same scene, woman and product as in the first attached image but without any lettering, badges or icons. evening bedroom, warm bedside lamp light, natural linen bedding in sand and white tones, plain solid light-wood headboard with an open top edge. In the RIGHT half: a young woman lies on a pillow under a linen blanket, both arms relaxed under the blanket, looking at the screen. On the top edge of the headboard is clamped a matte black metal spring-arm holder for a phone or tablet, exactly as in the reference photos: a C-shaped black desk clamp with a chrome vertical screw, a round pressure pad on top of the screw and a small chrome T-bar handle with two ball ends, plus a black star-shaped side knob; a black vertical socket on the clamp; from it ONE continuous articulated arm of THREE sections: two long equal sections (35 cm each), each made of two thin parallel black square bars with visible black coil springs and small silver rivets at the joints, then one clearly shorter single-bar section (20 cm); at its end a black cylindrical ball head, a short chrome rod and a black spring-loaded cradle with two jaws. Everything is black and chrome, NO red parts, no logos, no text on the product. It is fully visible and holds a generic modern black smartphone with no logo, gripped by the cradle jaws at its two SHORT ends, the jaws do not cover the screen, horizontal, showing a calm mountain lake landscape, about 40 cm from her face, slightly to the side. The arm is one unbroken chain: furniture edge, clamp, socket, long section, long section, short section, ball head, cradle, device. Only one arm, nothing floats in the air. The clamp grips the edge from both sides, the edge is a board about 3-4 cm thick. The LEFT half of the frame is a calm dark blurred bedroom wall, empty space for text. Photorealistic, shot on a full-frame camera, 35-50mm lens, natural realistic colors, believable ordinary Ukrainian apartment, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g1-before": {
+   "ar": "4:3",
+   "x": 1,
+   "refs": [
+    "ref-bed"
+   ],
+   "p": "4:3 photo, side view of a bed, evening bedroom, warm bedside lamp light, natural linen bedding in sand and white tones, plain solid light-wood headboard with an open top edge (use only the headboard and the camera direction from the reference, there is NO holder in this picture). A man about 35 in a grey t-shirt lies on his back, one arm stretched up holds a generic black smartphone with no logo above his face, the arm is visibly tired, with the other hand he rubs his forearm, slightly annoyed tired face. The top edge of the headboard behind him is empty and clearly visible. Photorealistic, shot on a full-frame camera, 35-50mm lens, natural realistic colors, believable ordinary Ukrainian apartment, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g1-after": {
+   "ar": "4:3",
+   "x": 1,
+   "refs": [
+    "g1-before",
+    "ref-bed",
+    "ref-open"
+   ],
+   "p": "Edit the first attached image: keep EXACTLY the same man, the same grey t-shirt, the same bed, bedding, lamp, light and camera angle. Changes only: both his arms now rest relaxed on the blanket, he smiles slightly and looks at the screen; on the top edge of the headboard is clamped a matte black metal spring-arm holder for a phone or tablet, exactly as in the reference photos: a C-shaped black desk clamp with a chrome vertical screw, a round pressure pad on top of the screw and a small chrome T-bar handle with two ball ends, plus a black star-shaped side knob; a black vertical socket on the clamp; from it ONE continuous articulated arm of THREE sections: two long equal sections (35 cm each), each made of two thin parallel black square bars with visible black coil springs and small silver rivets at the joints, then one clearly shorter single-bar section (20 cm); at its end a black cylindrical ball head, a short chrome rod and a black spring-loaded cradle with two jaws. Everything is black and chrome, NO red parts, no logos, no text on the product. The arm bends at the elbow and its short section holds the same smartphone horizontally exactly where his hand held it before, the cradle jaws grip the phone at its two short ends. The arm is one unbroken chain: furniture edge, clamp, socket, long section, long section, short section, ball head, cradle, device. Only one arm, nothing floats in the air. The clamp grips the edge from both sides, the edge is a board about 3-4 cm thick. No text, no logos."
+  },
+  "g4-krok1": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-clamp"
+   ],
+   "p": "Square close-up photo, daylight. A hand tightens the chrome T-bar handle of the black metal C-shaped desk clamp from the reference on the edge of a light wooden table top about 3.5 cm thick: the flat upper jaw lies on the table top, the round pad on the chrome screw presses the board from below, black cylindrical vertical socket with a round hole at the top, black star-shaped side knob. The arm is NOT installed yet, the socket is empty. Photorealistic, shot on a full-frame camera, 35-50mm lens, natural realistic colors, believable ordinary Ukrainian apartment, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g4-krok2": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-folded",
+    "ref-clamp",
+    "ref-open"
+   ],
+   "p": "Square photo, daylight, light wooden table. Two hands insert the lower metal pin of the folded arm into the round socket of the black clamp that is already tightened on the table edge. The whole product: a matte black metal spring-arm holder for a phone or tablet, exactly as in the reference photos: a C-shaped black desk clamp with a chrome vertical screw, a round pressure pad on top of the screw and a small chrome T-bar handle with two ball ends, plus a black star-shaped side knob; a black vertical socket on the clamp; from it ONE continuous articulated arm of THREE sections: two long equal sections (35 cm each), each made of two thin parallel black square bars with visible black coil springs and small silver rivets at the joints, then one clearly shorter single-bar section (20 cm); at its end a black cylindrical ball head, a short chrome rod and a black spring-loaded cradle with two jaws. Everything is black and chrome, NO red parts, no logos, no text on the product. The arm is folded, the empty cradle is already at its upper end. The arm is one unbroken chain: furniture edge, clamp, socket, long section, long section, short section, ball head, cradle, device. Only one arm, nothing floats in the air. The clamp grips the edge from both sides, the edge is a board about 3-4 cm thick. Photorealistic, shot on a full-frame camera, 35-50mm lens, natural realistic colors, believable ordinary Ukrainian apartment, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g4-krok3": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-back",
+    "ref-open",
+    "ref-folded"
+   ],
+   "p": "Square photo, daylight, home desk. A woman's hand turns a generic modern dark tablet with no logo, gripped by the cradle jaws at two opposite edges, the jaws do not cover the screen to horizontal position, her other hand holds the short upper section of the arm. The tablet screen shows a simple landscape photo. The product: a matte black metal spring-arm holder for a phone or tablet, exactly as in the reference photos: a C-shaped black desk clamp with a chrome vertical screw, a round pressure pad on top of the screw and a small chrome T-bar handle with two ball ends, plus a black star-shaped side knob; a black vertical socket on the clamp; from it ONE continuous articulated arm of THREE sections: two long equal sections (35 cm each), each made of two thin parallel black square bars with visible black coil springs and small silver rivets at the joints, then one clearly shorter single-bar section (20 cm); at its end a black cylindrical ball head, a short chrome rod and a black spring-loaded cradle with two jaws. Everything is black and chrome, NO red parts, no logos, no text on the product. It is clamped on the edge of the wooden desk, half unfolded. The arm is one unbroken chain: furniture edge, clamp, socket, long section, long section, short section, ball head, cradle, device. Only one arm, nothing floats in the air. The clamp grips the edge from both sides, the edge is a board about 3-4 cm thick. Photorealistic, shot on a full-frame camera, 35-50mm lens, natural realistic colors, believable ordinary Ukrainian apartment, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g3a-lizhko": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-folded",
+    "ref-open",
+    "ref-back"
+   ],
+   "p": "Square photo, evening bedroom, warm lamp, linen bedding. A young woman half-sits in bed leaning on pillows, holding a mug with both hands. On the edge of the wooden bedside table next to her is clamped a matte black metal spring-arm holder for a phone or tablet, exactly as in the reference photos: a C-shaped black desk clamp with a chrome vertical screw, a round pressure pad on top of the screw and a small chrome T-bar handle with two ball ends, plus a black star-shaped side knob; a black vertical socket on the clamp; from it ONE continuous articulated arm of THREE sections: two long equal sections (35 cm each), each made of two thin parallel black square bars with visible black coil springs and small silver rivets at the joints, then one clearly shorter single-bar section (20 cm); at its end a black cylindrical ball head, a short chrome rod and a black spring-loaded cradle with two jaws. Everything is black and chrome, NO red parts, no logos, no text on the product. It holds a generic modern dark tablet with no logo, gripped by the cradle jaws at two opposite edges, the jaws do not cover the screen, horizontal, at her eye level a bit to the side, screen towards her with a film-like landscape scene. The arm is one unbroken chain: furniture edge, clamp, socket, long section, long section, short section, ball head, cradle, device. Only one arm, nothing floats in the air. The clamp grips the edge from both sides, the edge is a board about 3-4 cm thick. Photorealistic, shot on a full-frame camera, 35-50mm lens, natural realistic colors, believable ordinary Ukrainian apartment, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g3b-kukhnia": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-folded",
+    "ref-open"
+   ],
+   "p": "Square photo, bright home kitchen in daylight. A woman about 40 in an apron kneads dough on a wooden countertop, both hands covered with flour. On the free edge of the countertop, far from the stove and the sink, is clamped a matte black metal spring-arm holder for a phone or tablet, exactly as in the reference photos: a C-shaped black desk clamp with a chrome vertical screw, a round pressure pad on top of the screw and a small chrome T-bar handle with two ball ends, plus a black star-shaped side knob; a black vertical socket on the clamp; from it ONE continuous articulated arm of THREE sections: two long equal sections (35 cm each), each made of two thin parallel black square bars with visible black coil springs and small silver rivets at the joints, then one clearly shorter single-bar section (20 cm); at its end a black cylindrical ball head, a short chrome rod and a black spring-loaded cradle with two jaws. Everything is black and chrome, NO red parts, no logos, no text on the product. It holds a generic modern dark tablet with no logo, gripped by the cradle jaws at two opposite edges, the jaws do not cover the screen above the countertop at her eye level, the screen shows a photo of a baked pie, no text. The arm is one unbroken chain: furniture edge, clamp, socket, long section, long section, short section, ball head, cradle, device. Only one arm, nothing floats in the air. The clamp grips the edge from both sides, the edge is a board about 3-4 cm thick. Photorealistic, shot on a full-frame camera, 35-50mm lens, natural realistic colors, believable ordinary Ukrainian apartment, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g3c-ziomka": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-open",
+    "ref-back"
+   ],
+   "p": "Square photo, high three-quarter side view of a white work table, soft daylight. A manicurist paints a client's nails with a small brush, only hands are in focus. On the far edge of the table is clamped a matte black metal spring-arm holder for a phone or tablet, exactly as in the reference photos: a C-shaped black desk clamp with a chrome vertical screw, a round pressure pad on top of the screw and a small chrome T-bar handle with two ball ends, plus a black star-shaped side knob; a black vertical socket on the clamp; from it ONE continuous articulated arm of THREE sections: two long equal sections (35 cm each), each made of two thin parallel black square bars with visible black coil springs and small silver rivets at the joints, then one clearly shorter single-bar section (20 cm); at its end a black cylindrical ball head, a short chrome rod and a black spring-loaded cradle with two jaws. Everything is black and chrome, NO red parts, no logos, no text on the product. The arm reaches over the table and holds a generic modern black smartphone with no logo, gripped by the cradle jaws at its two SHORT ends, the jaws do not cover the screen, lying perfectly parallel to the table above the hands, its rear camera looking straight down, its screen facing up and showing the same hands. The arm is one unbroken chain: furniture edge, clamp, socket, long section, long section, short section, ball head, cradle, device. Only one arm, nothing floats in the air. The clamp grips the edge from both sides, the edge is a board about 3-4 cm thick. Photorealistic, shot on a full-frame camera, 35-50mm lens, natural realistic colors, believable ordinary Ukrainian apartment, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g3d-stil": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-folded",
+    "ref-open"
+   ],
+   "p": "Square photo, tidy home office desk in daylight. A man about 30 types on a keyboard in front of a monitor with a blank abstract blue screen. On the back edge of the desk is clamped a matte black metal spring-arm holder for a phone or tablet, exactly as in the reference photos: a C-shaped black desk clamp with a chrome vertical screw, a round pressure pad on top of the screw and a small chrome T-bar handle with two ball ends, plus a black star-shaped side knob; a black vertical socket on the clamp; from it ONE continuous articulated arm of THREE sections: two long equal sections (35 cm each), each made of two thin parallel black square bars with visible black coil springs and small silver rivets at the joints, then one clearly shorter single-bar section (20 cm); at its end a black cylindrical ball head, a short chrome rod and a black spring-loaded cradle with two jaws. Everything is black and chrome, NO red parts, no logos, no text on the product. It holds a generic modern black smartphone with no logo, gripped by the cradle jaws at its two SHORT ends, the jaws do not cover the screen in VERTICAL orientation next to the monitor at eye level, with the smiling face of a woman on a video call, no interface text. The arm is one unbroken chain: furniture edge, clamp, socket, long section, long section, short section, ball head, cradle, device. Only one arm, nothing floats in the air. The clamp grips the edge from both sides, the edge is a board about 3-4 cm thick. Photorealistic, shot on a full-frame camera, 35-50mm lens, natural realistic colors, believable ordinary Ukrainian apartment, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g3e-uroky": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-folded",
+    "ref-open"
+   ],
+   "p": "Square photo, daylight, child's desk at home. A schoolchild about 10 years old, fully clothed in a sweater, seen from behind over the shoulder, writes in a paper notebook on the desk. On the side edge of the desk is clamped a matte black metal spring-arm holder for a phone or tablet, exactly as in the reference photos: a C-shaped black desk clamp with a chrome vertical screw, a round pressure pad on top of the screw and a small chrome T-bar handle with two ball ends, plus a black star-shaped side knob; a black vertical socket on the clamp; from it ONE continuous articulated arm of THREE sections: two long equal sections (35 cm each), each made of two thin parallel black square bars with visible black coil springs and small silver rivets at the joints, then one clearly shorter single-bar section (20 cm); at its end a black cylindrical ball head, a short chrome rod and a black spring-loaded cradle with two jaws. Everything is black and chrome, NO red parts, no logos, no text on the product. The arm is folded short and holds a generic modern dark tablet with no logo, gripped by the cradle jaws at two opposite edges, the jaws do not cover the screen, horizontal, above the notebook, the screen shows a simple picture of the planet Earth, no text. The arm is one unbroken chain: furniture edge, clamp, socket, long section, long section, short section, ball head, cradle, device. Only one arm, nothing floats in the air. The clamp grips the edge from both sides, the edge is a board about 3-4 cm thick. Photorealistic, shot on a full-frame camera, 35-50mm lens, natural realistic colors, believable ordinary Ukrainian apartment, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g3f-hobi": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-folded",
+    "ref-open"
+   ],
+   "p": "Square photo, cozy armchair by the window in daylight. Hands of an older woman knit a cream scarf with two needles. On the edge of the small wooden side table next to the armchair is clamped a matte black metal spring-arm holder for a phone or tablet, exactly as in the reference photos: a C-shaped black desk clamp with a chrome vertical screw, a round pressure pad on top of the screw and a small chrome T-bar handle with two ball ends, plus a black star-shaped side knob; a black vertical socket on the clamp; from it ONE continuous articulated arm of THREE sections: two long equal sections (35 cm each), each made of two thin parallel black square bars with visible black coil springs and small silver rivets at the joints, then one clearly shorter single-bar section (20 cm); at its end a black cylindrical ball head, a short chrome rod and a black spring-loaded cradle with two jaws. Everything is black and chrome, NO red parts, no logos, no text on the product. The arm comes from the side and holds a generic modern dark tablet with no logo, gripped by the cradle jaws at two opposite edges, the jaws do not cover the screen, horizontal, the screen shows a close-up of knitting stitches, no text. The arm is one unbroken chain: furniture edge, clamp, socket, long section, long section, short section, ball head, cradle, device. Only one arm, nothing floats in the air. The clamp grips the edge from both sides, the edge is a board about 3-4 cm thick. Photorealistic, shot on a full-frame camera, 35-50mm lens, natural realistic colors, believable ordinary Ukrainian apartment, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g5-strubtsyna": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-clamp"
+   ],
+   "p": "Square macro product photo: the black metal desk clamp exactly as in the reference, tightened on the edge of a light oak table top, dramatic side light, warm neutral blurred background. Clearly visible: flat upper jaw, round pad pressing the board from below, chrome threaded screw, chrome T-bar handle with two balls, black star-shaped side knob, black socket. Photorealistic, shot on a full-frame camera, 35-50mm lens, natural realistic colors, believable ordinary Ukrainian apartment, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g5-zatyskach": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-back"
+   ],
+   "p": "Square macro product photo from behind, dark neutral graphite background, crisp rim light: the black spring-loaded cradle exactly as in the reference (one solid cradle, ignore the grey semi-transparent ghost copies), two coil springs visible, round black ball-joint nut, short chrome rod with a ball, black cylindrical head with a small lever. The cradle holds a generic modern dark tablet with no logo, gripped by the cradle jaws at two opposite edges, the jaws do not cover the screen seen from its plain back side. Photorealistic, shot on a full-frame camera, 35-50mm lens, natural realistic colors, believable ordinary Ukrainian apartment, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g5-sharnir": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-open"
+   ],
+   "p": "Square macro product photo, light warm linen-colored background, soft side light: the elbow joint between the two long sections of the black arm from the reference, bent at about 90 degrees: a flat black joint plate with silver rivets, two thin parallel square bars in each section, black coil spring inside. The sections go out of the frame. Photorealistic, shot on a full-frame camera, 35-50mm lens, natural realistic colors, believable ordinary Ukrainian apartment, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g6-tovar": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-open",
+    "ref-folded",
+    "ref-back"
+   ],
+   "p": "Square studio catalog photo on a plain seamless warm off-white background (#F4F1EC), soft realistic shadow. The whole product, nothing cropped: a matte black metal spring-arm holder for a phone or tablet, exactly as in the reference photos: a C-shaped black desk clamp with a chrome vertical screw, a round pressure pad on top of the screw and a small chrome T-bar handle with two ball ends, plus a black star-shaped side knob; a black vertical socket on the clamp; from it ONE continuous articulated arm of THREE sections: two long equal sections (35 cm each), each made of two thin parallel black square bars with visible black coil springs and small silver rivets at the joints, then one clearly shorter single-bar section (20 cm); at its end a black cylindrical ball head, a short chrome rod and a black spring-loaded cradle with two jaws. Everything is black and chrome, NO red parts, no logos, no text on the product. The clamp is fixed on the edge of a short piece of light oak board, the arm is half unfolded, the empty cradle at the end. The arm is one unbroken chain: furniture edge, clamp, socket, long section, long section, short section, ball head, cradle, device. Only one arm, nothing floats in the air. The clamp grips the edge from both sides, the edge is a board about 3-4 cm thick. No people, no phone. Photorealistic, shot on a full-frame camera, 35-50mm lens, natural realistic colors, believable ordinary Ukrainian apartment, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  }
+ }
+}
