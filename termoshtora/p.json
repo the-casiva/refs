@@ -1,0 +1,111 @@
+{
+ "items": {
+  "g0-hero": {
+   "ar": "1:1",
+   "x": 4,
+   "refs": [
+    "ref-hang",
+    "ref-loops",
+    "ref-corner"
+   ],
+   "p": "Square 1:1 e-commerce product infographic, premium marketplace style. Background: a cozy hallway of a Ukrainian private house on a winter evening, warm lamp light on the left, a frosty blue glow around the entrance door edges on the right, softly blurred, cinematic lighting, high contrast. Product, large, about 55% of the frame, on the right: a thick quilted insulated door curtain, exactly as in the reference photos: one flat rectangular padded panel 1.4 m wide, light beige satin-like raincoat fabric on the front with large diamond quilting stitches, dark graphite almost black fabric on the back with the same diamond quilting, thin beige edge binding, and a row of short flat beige fabric loops with velcro along the top edge. It is NOT gathered or pleated, it hangs flat and slightly puffy like a quilted blanket. No grommets, no metal rings, no zipper, no logos, no text on the product. The curtain hangs from a simple straight metal rod fixed on the wall just above the door frame; every fabric loop wraps around the rod; the panel covers the whole doorway and reaches almost to the floor. Physically correct, nothing floats. The lower corner of the curtain is gently folded towards the viewer so the dark graphite back side is visible. Top: huge ultra-bold uppercase Ukrainian headline in one line \"ТЕРМОШТОРА\", glossy white-to-warm-amber gradient letters with subtle 3D depth and drop shadow. Below the headline: rounded amber (#FFB03A) pill badge with dark text \"НА ДВЕРІ Й ВІКНА\". Left column: 4 feature badges, each a circular amber icon badge with a simple dark line icon and a bold uppercase white title: \"МЕНШЕ ПРОТЯГІВ\", \"УТЕПЛЕНА\", \"НА ЛИПУЧКАХ\", \"ДВОСТОРОННЯ\". Text never covers the product. Clean modern sans-serif typography, perfect Cyrillic spelling, all text crisp and legible, no other text, no logos, no watermark."
+  },
+  "g1-before": {
+   "ar": "4:3",
+   "x": 1,
+   "refs": [
+    "ref-hang"
+   ],
+   "p": "Hallway of an ordinary Ukrainian private house in winter, camera straight at a closed old wooden entrance door painted beige-brown, a bare straight metal rod is already fixed on the wall above the door, NO curtain anywhere. Cold bluish daylight, a thin line of light under the door and frost in the corner of the small door window. A woman about 40 in a thick cardigan and scarf stands on the left side, hugging herself, looking at the gap under the door. A rolled towel lies on the floor against the bottom of the door. Photorealistic, shot on a full-frame camera, 35mm lens, natural realistic colors, believable ordinary Ukrainian home, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g1-after": {
+   "ar": "4:3",
+   "x": 1,
+   "refs": [
+    "ref-hang",
+    "ref-loops"
+   ],
+   "p": "The FIRST attached image is the scene. Keep the same hallway, same camera, same walls, floor, furniture and the same woman, change only this: the door is now fully covered by a thick quilted insulated door curtain, exactly as in the reference photos: one flat rectangular padded panel 1.4 m wide, light beige satin-like raincoat fabric on the front with large diamond quilting stitches, dark graphite almost black fabric on the back with the same diamond quilting, thin beige edge binding, and a row of short flat beige fabric loops with velcro along the top edge. It is NOT gathered or pleated, it hangs flat and slightly puffy like a quilted blanket. No grommets, no metal rings, no zipper, no logos, no text on the product. The curtain hangs from a simple straight metal rod fixed on the wall just above the door frame; every fabric loop wraps around the rod; the panel covers the whole doorway and reaches almost to the floor. Physically correct, nothing floats. The towel on the floor is gone. The woman now wears a light long-sleeve top without scarf, relaxed, holding a cup of tea, on the left side, not covering the curtain. Warm cozy lamp light. Photorealistic, shot on a full-frame camera, 35mm lens, natural realistic colors, believable ordinary Ukrainian home, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g3a-vkhid": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-hang",
+    "ref-loops"
+   ],
+   "p": "Entrance hallway of an apartment, evening warm light. a thick quilted insulated door curtain, exactly as in the reference photos: one flat rectangular padded panel 1.4 m wide, light beige satin-like raincoat fabric on the front with large diamond quilting stitches, dark graphite almost black fabric on the back with the same diamond quilting, thin beige edge binding, and a row of short flat beige fabric loops with velcro along the top edge. It is NOT gathered or pleated, it hangs flat and slightly puffy like a quilted blanket. No grommets, no metal rings, no zipper, no logos, no text on the product covers the entrance door. The curtain hangs from a simple straight metal rod fixed on the wall just above the door frame; every fabric loop wraps around the rod; the panel covers the whole doorway and reaches almost to the floor. Physically correct, nothing floats. A man pulls the edge of the curtain aside with one hand along the rod to go out, the door is visible behind it. Coat rack and shoes nearby. Photorealistic, shot on a full-frame camera, 35mm lens, natural realistic colors, believable ordinary Ukrainian home, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g3b-balkon": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-hang",
+    "ref-wall"
+   ],
+   "p": "Living room with a balcony door on a snowy day. a thick quilted insulated door curtain, exactly as in the reference photos: one flat rectangular padded panel 1.4 m wide, light beige satin-like raincoat fabric on the front with large diamond quilting stitches, dark graphite almost black fabric on the back with the same diamond quilting, thin beige edge binding, and a row of short flat beige fabric loops with velcro along the top edge. It is NOT gathered or pleated, it hangs flat and slightly puffy like a quilted blanket. No grommets, no metal rings, no zipper, no logos, no text on the product hangs over the balcony door on a straight metal rod, covering the door completely; the window next to it stays open and shows snowy trees. A woman reads a book in an armchair next to it. Photorealistic, shot on a full-frame camera, 35mm lens, natural realistic colors, believable ordinary Ukrainian home, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g3c-dacha": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-hang",
+    "ref-corner"
+   ],
+   "p": "Small wooden country house (dacha) interior with plank walls, late autumn. a thick quilted insulated door curtain, exactly as in the reference photos: one flat rectangular padded panel 1.4 m wide, light beige satin-like raincoat fabric on the front with large diamond quilting stitches, dark graphite almost black fabric on the back with the same diamond quilting, thin beige edge binding, and a row of short flat beige fabric loops with velcro along the top edge. It is NOT gathered or pleated, it hangs flat and slightly puffy like a quilted blanket. No grommets, no metal rings, no zipper, no logos, no text on the product covers the plank entrance door. The curtain hangs from a simple straight metal rod fixed on the wall just above the door frame; every fabric loop wraps around the rod; the panel covers the whole doorway and reaches almost to the floor. Physically correct, nothing floats. A lit wood stove and a bench with firewood at a safe distance on the other side of the room. Photorealistic, shot on a full-frame camera, 35mm lens, natural realistic colors, believable ordinary Ukrainian home, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g3d-maisternia": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-hang",
+    "ref-corner"
+   ],
+   "p": "Home workshop in a garage, workbench with tools. a thick quilted insulated door curtain, exactly as in the reference photos: one flat rectangular padded panel 1.4 m wide, light beige satin-like raincoat fabric on the front with large diamond quilting stitches, dark graphite almost black fabric on the back with the same diamond quilting, thin beige edge binding, and a row of short flat beige fabric loops with velcro along the top edge. It is NOT gathered or pleated, it hangs flat and slightly puffy like a quilted blanket. No grommets, no metal rings, no zipper, no logos, no text on the product covers the side door of the garage, the dark graphite side faces the room and the edge is folded so a strip of the beige side is visible. The curtain hangs from a simple straight metal rod fixed on the wall just above the door frame; every fabric loop wraps around the rod; the panel covers the whole doorway and reaches almost to the floor. Physically correct, nothing floats. A man in a work jacket works at the bench. Photorealistic, shot on a full-frame camera, 35mm lens, natural realistic colors, believable ordinary Ukrainian home, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g4-krok1": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-hang"
+   ],
+   "p": "Close shot: hands measure the width of a door frame with a yellow tape measure, a simple straight metal rod is already fixed on the wall just above the frame. No curtain in the frame. Tape measure without readable numbers. Photorealistic, shot on a full-frame camera, 35mm lens, natural realistic colors, believable ordinary Ukrainian home, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g4-krok2": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-loops"
+   ],
+   "p": "Close-up: two hands wrap one short flat beige fabric loop with velcro around a straight metal curtain rod and press the velcro closed. The loop is sewn to the top edge of a thick quilted insulated door curtain, exactly as in the reference photos: one flat rectangular padded panel 1.4 m wide, light beige satin-like raincoat fabric on the front with large diamond quilting stitches, dark graphite almost black fabric on the back with the same diamond quilting, thin beige edge binding, and a row of short flat beige fabric loops with velcro along the top edge. It is NOT gathered or pleated, it hangs flat and slightly puffy like a quilted blanket. No grommets, no metal rings, no zipper, no logos, no text on the product. Two more loops of the same curtain are visible next to it. Photorealistic, shot on a full-frame camera, 35mm lens, natural realistic colors, believable ordinary Ukrainian home, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g4-krok3": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-hang",
+    "ref-loops"
+   ],
+   "p": "A woman seen from behind straightens the edge of a thick quilted insulated door curtain, exactly as in the reference photos: one flat rectangular padded panel 1.4 m wide, light beige satin-like raincoat fabric on the front with large diamond quilting stitches, dark graphite almost black fabric on the back with the same diamond quilting, thin beige edge binding, and a row of short flat beige fabric loops with velcro along the top edge. It is NOT gathered or pleated, it hangs flat and slightly puffy like a quilted blanket. No grommets, no metal rings, no zipper, no logos, no text on the product hanging over a door. The curtain hangs from a simple straight metal rod fixed on the wall just above the door frame; every fabric loop wraps around the rod; the panel covers the whole doorway and reaches almost to the floor. Physically correct, nothing floats. She smooths the side edge against the door frame with both hands. Photorealistic, shot on a full-frame camera, 35mm lens, natural realistic colors, believable ordinary Ukrainian home, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g5-petli": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-loops",
+    "ref-corner"
+   ],
+   "p": "Macro product photo of the top edge of a thick quilted insulated door curtain, exactly as in the reference photos: one flat rectangular padded panel 1.4 m wide, light beige satin-like raincoat fabric on the front with large diamond quilting stitches, dark graphite almost black fabric on the back with the same diamond quilting, thin beige edge binding, and a row of short flat beige fabric loops with velcro along the top edge. It is NOT gathered or pleated, it hangs flat and slightly puffy like a quilted blanket. No grommets, no metal rings, no zipper, no logos, no text on the product, hanging on a straight metal rod: three short flat beige loops with velcro wrapped around the rod, diamond quilting clearly visible, soft side light. Photorealistic, shot on a full-frame camera, 35mm lens, natural realistic colors, believable ordinary Ukrainian home, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  },
+  "g6-tovar": {
+   "ar": "1:1",
+   "x": 1,
+   "refs": [
+    "ref-loops",
+    "ref-hang",
+    "ref-corner"
+   ],
+   "p": "Clean studio product photo on a light warm grey background: a thick quilted insulated door curtain, exactly as in the reference photos: one flat rectangular padded panel 1.4 m wide, light beige satin-like raincoat fabric on the front with large diamond quilting stitches, dark graphite almost black fabric on the back with the same diamond quilting, thin beige edge binding, and a row of short flat beige fabric loops with velcro along the top edge. It is NOT gathered or pleated, it hangs flat and slightly puffy like a quilted blanket. No grommets, no metal rings, no zipper, no logos, no text on the product. It hangs flat from a straight metal rod by its loops, full height visible, proportions 1.4 m wide by 2.4 m high, one lower corner folded forward to show the dark graphite back. Photorealistic, shot on a full-frame camera, 35mm lens, natural realistic colors, believable ordinary Ukrainian home, correct human anatomy, no holiday decorations, no text, no letters, no watermark, no brand logos."
+  }
+ }
+}
